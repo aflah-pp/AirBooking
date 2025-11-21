@@ -1,5 +1,5 @@
 ## 🚀 Components Overview
-
+```
 📦 components
 ┣ 📜 AllUserTable.jsx
 ┣ 📜 BoardingPass.jsx
@@ -17,7 +17,7 @@
 ┣ 📜 ReserveTicket.jsx
 ┣ 📜 RoomCard.jsx
 ┗ 📜 index.js
-
+```
 🧩 Component-by-Component Breakdown
 
 ### 📌 Header
