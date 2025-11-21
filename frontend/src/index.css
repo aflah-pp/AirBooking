@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@100..900&family=Barlow:wght@100..900&family=Gilda+Display&display=swap');
+@import 'tailwindcss';
+
+/* ------------------------- */
+/*   BASE STYLES             */
+/* ------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6px;
+  }
+
+  html::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  html::-webkit-scrollbar-thumb {
+    border-radius: 2px;
+    background-color: #a37d4c;
+  }
+
+  html::-webkit-scrollbar-track {
+    background-color: #ffffff;
+  }
+
+  body {
+    background-color: #030712;
+    color: #e5e7eb;
+    font-family: 'Barlow', sans-serif;
+  }
+}
+
+/* ------------------------- */
+/*   COMPONENTS              */
+/* ------------------------- */
+@layer components {
+  .h2 {
+    font-family: 'Gilda Display', serif;
+    font-size: 45px;
+    margin-bottom: 1rem;
+  }
+
+  .h3 {
+    font-family: 'Gilda Display', serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+  }
+
+  .btn {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    transition: all 0.2s;
+  }
+
+  .btn-sm {
+    height: 48px;
+  }
+  .btn-lg {
+    height: 60px;
+  }
+
+  .btn-primary {
+    background-color: #1952efa1;
+  }
+  .btn-primary:hover {
+    background-color: #2251ae;
+  }
+
+  .btn-secondary {
+    background-color: #0a0a0a;
+  }
+  .btn-secondary:hover {
+    background-color: #44403a;
+  }
+
+  .btn-white {
+    background-color: #ffffff;
+    color: #0a0a0a;
+  }
+}
